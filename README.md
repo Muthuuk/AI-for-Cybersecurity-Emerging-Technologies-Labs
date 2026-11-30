@@ -30,7 +30,7 @@ Labs are being added chapter by chapter, in order.
 
 | Ch | Chapter (online lessons) | Lab | Open |
 |---|---|---|---|
-| 1 | [AI-Driven Secure IoT Application Development](https://muthuuk.github.io/AI-for-Cybersecurity-Emerging-Technologies/ch01/) |  | Coming soon |
+| 1 | [AI-Driven Secure IoT Application Development](https://muthuuk.github.io/AI-for-Cybersecurity-Emerging-Technologies/ch01/) | Shrink an IoT attack detector to fit a device (quantization, pruning, distillation), choose device, gateway or cloud, federated learning with differential privacy, and device life-cycle checks | [![Open lab in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Emerging-Technologies-Labs/blob/main/Chapter-01/ch01_iot_security_lab.ipynb) [Challenge](https://colab.research.google.com/github/Muthuuk/AI-for-Cybersecurity-Emerging-Technologies-Labs/blob/main/Chapter-01/ch01_student_challenge.ipynb) |
 | 2 | [AI and Blockchain Integration for Cybersecurity](https://muthuuk.github.io/AI-for-Cybersecurity-Emerging-Technologies/ch02/) |  | Coming soon |
 | 3 | [Future of AI Cybersecurity: Quantum Computing and Beyond](https://muthuuk.github.io/AI-for-Cybersecurity-Emerging-Technologies/ch03/) |  | Coming soon |
 | 4 | [AI Ethics in Cybersecurity: Accountability, Trust and Human Oversight](https://muthuuk.github.io/AI-for-Cybersecurity-Emerging-Technologies/ch04/) |  | Coming soon |
